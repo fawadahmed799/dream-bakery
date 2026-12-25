@@ -1,0 +1,11 @@
+{
+  "name": "Dream Bakery",
+  "short_name": "Dream Bakery",
+  "description": "Mix, bake and decorate your way to a dreamy dessert shop!",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffaf2",
+  "theme_color": "#fff3f6",
+  "orientation": "portrait",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

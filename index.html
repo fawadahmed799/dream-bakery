@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff3f6">
+  <meta name="description" content="Mix, bake and decorate your way to a dreamy dessert shop!">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <title>Dream Bakery</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <button class="icon-btn" id="soundBtn" aria-label="Toggle sound">♫</button>
+      <div class="brand"><span class="brand-icon">✿</span><span>dream bakery</span></div>
+      <div class="wallet" aria-label="Coins"><span>🪙</span><b id="coins">0</b></div>
+    </header>
+
+    <section class="bakery-scene" aria-label="Your bakery">
+      <div class="scene-sun">☼</div><div class="cloud cloud-one">☁</div><div class="cloud cloud-two">☁</div>
+      <div class="sign">♡ <span>Sweet Dreams</span> ♡</div>
+      <div class="shelf"><span>🍪</span><span>🧁</span><span>🍩</span><span>🍰</span></div>
+      <div class="counter"></div>
+      <div class="baker" aria-hidden="true"><div class="hat">♧</div><div class="face">◡</div><div class="apron">♡</div></div>
+      <div class="plant plant-left">🌿</div><div class="plant plant-right">🪴</div>
+      <div class="scene-sparkle sparkle-a">✦</div><div class="scene-sparkle sparkle-b">✧</div>
+    </section>
+
+    <section class="game-panel">
+      <div class="level-row"><div><span class="eyebrow" id="levelKicker">LEVEL 1 · CUPCAKE CORNER</span><h1 id="welcome">A sweet start!</h1></div><button class="book-btn" id="bookBtn" aria-label="Recipe book">📖</button></div>
+      <div class="progress-line"><span id="progressFill"></span></div>
+      <div class="order-card">
+        <div class="customer"><span id="customerEmoji">🐰</span><span class="customer-name" id="customerName">Rosie wants...</span></div>
+        <div class="order-text" id="orderText">a strawberry cupcake</div>
+        <div class="order-tags" id="orderTags"></div>
+      </div>
+
+      <div class="bake-area">
+        <div class="dessert-stage" id="dessertStage"><div class="plate"></div><div class="dessert" id="dessert">🧁</div><div class="shine">✦</div></div>
+        <div class="steps" id="steps"></div>
+        <div class="choices" id="choices"></div>
+        <button class="primary-btn" id="actionBtn">Start baking <span>→</span></button>
+        <button class="text-btn hidden" id="skipBtn">Clear dessert</button>
+      </div>
+      <div class="tip" id="tip">Pick the ingredients your customer asked for!</div>
+    </section>
+
+    <nav class="bottom-nav"><button class="nav-item active" data-tab="bakery"><span>🏠</span>Bakery</button><button class="nav-item" data-tab="menu"><span>🍓</span>Recipes</button><button class="nav-item" data-tab="shop"><span>🛍️</span>Decor</button></nav>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" id="modal" role="dialog" aria-modal="true"></section></div>
+  <script src="game.js" defer></script>
+</body>
+</html>
