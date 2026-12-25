@@ -9,6 +9,10 @@
   ];
   const customers=[['🐰','Rosie'],['🐻','Benny'],['🦊','Poppy'],['🐼','Mochi'],['🐱','Luna'],['🐸','Minty']];
   const ingredients=[
+    {name:'chocolate',emoji:'🍫',group:'base'},
+    {name:'vanilla icing',emoji:'🍦',group:'frosting'},
+    {name:'pink icing',emoji:'🌸',group:'frosting'},
+    {name:'rainbow sprinkles',emoji:'🌈',group:'topping'},
     {name:'strawberry',emoji:'🍓',group:'fruit'},{name:'blueberry',emoji:'🫐',group:'fruit'},{name:'cherry',emoji:'🍒',group:'fruit'},
     {name:'pink frosting',emoji:'🌸',group:'frosting'},{name:'vanilla frosting',emoji:'🍦',group:'frosting'},{name:'chocolate frosting',emoji:'🍫',group:'frosting'},
     {name:'sprinkles',emoji:'🌈',group:'topping'},{name:'star sprinkles',emoji:'⭐',group:'topping'},{name:'heart icing',emoji:'💖',group:'topping'},
